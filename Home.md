@@ -8,11 +8,11 @@ Cross-frequency coupling refers to a statistical relationship between activities
 **CFC** comprises four different subtypes, such as Phase-Phase Coupling (**PPC**), Amplitude-Amplitude Coupling (**AAC**), Phase-Amplitude Coupling (**PAC**) and Phase-Frequency Coupling (**PFC**) (_Jensen, & Colgin, 2007; Hyafil, Giraud, Fontolan, & Gutkin, 2015_). Among them, **PAC** is perhaps the most commonly used method for calculating **CFC** (_Canoolty et al., 2006_) and has been confirmed in physiology studies (_Bragin et al., 1995; Jesen &Colgin 2007; Lakatos et al., 2005_) and computational and theoretical simulations (_Lisman 2005_).
 
 _Refs:_
-_Bragin, A., Jandó, G., Nádasdy, Z., Hetke, J., Wise, K., & Buzsáki, G. (1995). Gamma (40-100 Hz) oscillation in the hippocampus of the behaving rat. Journal of Neuroscience, 15(1), 47-60._
+_Bragin, A., Jandó, G., Nádasdy, Z., Hetke, J., Wise, K., & Buzsáki, G. (1995). Gamma (40-100 Hz) oscillation in the hippocampus of the behaving rat. **Journal of Neuroscience**, 15(1), 47-60._
 
-_Lakatos, P., Shah, A. S., Knuth, K. H., Ulbert, I., Karmos, G., & Schroeder, C. E. (2005). An oscillatory hierarchy controlling neuronal excitability and stimulus processing in the auditory cortex. Journal of neurophysiology, 94(3), 1904-1911._
+_Lakatos, P., Shah, A. S., Knuth, K. H., Ulbert, I., Karmos, G., & Schroeder, C. E. (2005). An oscillatory hierarchy controlling neuronal excitability and stimulus processing in the auditory cortex. **Journal of neurophysiology**, 94(3), 1904-1911._
 
-_Lisman, J. (2005). The theta/gamma discrete phase code occuring during the hippocampal phase precession may be a more general brain coding scheme. Hippocampus, 15(7), 913-922._
+_Lisman, J. (2005). The theta/gamma discrete phase code occuring during the hippocampal phase precession may be a more general brain coding scheme. **Hippocampus**, 15(7), 913-922._
 
 _Canolty, R. T., Edwards, E., Dalal, S. S., Soltani, M., Nagarajan, S. S., Kirsch, H. E., ... & Knight, R. T. (2006). High gamma power is phase-locked to theta oscillations in human neocortex. **Science**, 313(5793), 1626-1628._
 
@@ -42,5 +42,5 @@ Step2: compute the power of high frequency and convolving with the same wavelet 
 
 Step3: compute the phase of high frequency and use the same method in **ISPC**.
 
-_Mormann, F., Fell, J., Axmacher, N., Weber, B., Lehnertz, K., Elger, C. E., & Fernández, G. (2005). Phase/amplitude reset and theta–gamma interaction in the human medial temporal lobe during a continuous word recognition memory task. Hippocampus, 15(7), 890-900._
+_Mormann, F., Fell, J., Axmacher, N., Weber, B., Lehnertz, K., Elger, C. E., & Fernández, G. (2005). Phase/amplitude reset and theta–gamma interaction in the human medial temporal lobe during a continuous word recognition memory task. **Hippocampus**, 15(7), 890-900._
 
