@@ -14,13 +14,13 @@ _Lakatos, P., Shah, A. S., Knuth, K. H., Ulbert, I., Karmos, G., & Schroeder, C.
 
 _Lisman, J. (2005). The theta/gamma discrete phase code occuring during the hippocampal phase precession may be a more general brain coding scheme. Hippocampus, 15(7), 913-922._
 
-_Canolty, R. T., Edwards, E., Dalal, S. S., Soltani, M., Nagarajan, S. S., Kirsch, H. E., ... & Knight, R. T. (2006). High gamma power is phase-locked to theta oscillations in human neocortex. Science, 313(5793), 1626-1628._
+_Canolty, R. T., Edwards, E., Dalal, S. S., Soltani, M., Nagarajan, S. S., Kirsch, H. E., ... & Knight, R. T. (2006). High gamma power is phase-locked to theta oscillations in human neocortex. **Science**, 313(5793), 1626-1628._
 
-_Jensen, O., & Colgin, L. L. (2007). Cross-frequency coupling between neuronal oscillations. Trends in cognitive sciences, 11(7), 267-269._
+_Jensen, O., & Colgin, L. L. (2007). Cross-frequency coupling between neuronal oscillations. **Trends in cognitive sciences**, 11(7), 267-269._
 
-_Canolty, R. T., & Knight, R. T. (2010). The functional role of cross-frequency coupling. Trends in cognitive sciences, 14(11), 506-515._
+_Canolty, R. T., & Knight, R. T. (2010). The functional role of cross-frequency coupling. **Trends in cognitive sciences**, 14(11), 506-515._
 
-_Hyafil, A., Giraud, A. L., Fontolan, L., & Gutkin, B. (2015). Neural cross-frequency coupling: connecting architectures, mechanisms, and functions. Trends in neurosciences, 38(11), 725-740._
+_Hyafil, A., Giraud, A. L., Fontolan, L., & Gutkin, B. (2015). Neural cross-frequency coupling: connecting architectures, mechanisms, and functions. **Trends in neurosciences**, 38(11), 725-740._
 
 ## How to compute **PAC**?
 The quantification of **PAC** is based on Euler’s formula. The length of the average vector is the measure of **PAC** (_Canolty et al., 2006_):
